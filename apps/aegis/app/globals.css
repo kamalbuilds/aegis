@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0a0b0d;
+  --color-fg: #ededed;
+  --color-muted: #6b7280;
+  --color-accent: #22d3ee;
+  --color-success: #10b981;
+  --color-danger: #ef4444;
+  --color-warn: #f59e0b;
+  --font-mono: "JetBrains Mono", "Geist Mono", "Fira Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #0a0b0d;
+    color: #ededed;
+    font-family: var(--font-inter), Inter, system-ui, sans-serif;
+  }
+  body {
+    background-color: #0a0b0d;
+    color: #ededed;
+  }
+  ::selection {
+    background: rgba(34, 211, 238, 0.2);
+  }
+}
+
+.num {
+  font-family: "JetBrains Mono", "Geist Mono", "Fira Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
